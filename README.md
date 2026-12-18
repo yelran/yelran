@@ -3,11 +3,14 @@
 # Hi, I'm Yerin Lee
 **IoT** Major · **AI Convergence** Double Major, 3rd Year
 
-  <br>
-  
-</div>
+<a href="https://www.linkedin.com/in/%EC%98%88%EB%A6%B0-%EC%9D%B4-620a90405"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" height="22"></a>
+<a href="https://velog.io/@yyelran"><img src="https://img.shields.io/badge/velog-20C997?style=flat-square&logo=velog&logoColor=white" height="22"></a>
+<a href="mailto:20241250@sungshin.ac.kr"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" height="22"></a>
 
 </div>
+
+
+<br>
 
 ---
 
@@ -54,7 +57,9 @@ Mobility Track Member · Autonomous Driving Project
 SK AI Extracurricular Program · Capability-based New Business Diagnosis AI Project (SKT)
 
 
+
 ---
+
 ## 💻 Tech Stack
 
 **Languages**
@@ -71,6 +76,7 @@ SK AI Extracurricular Program · Capability-based New Business Diagnosis AI Proj
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-222C37?style=flat&logo=unity&logoColor=white)
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
@@ -80,3 +86,4 @@ SK AI Extracurricular Program · Capability-based New Business Diagnosis AI Proj
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
 ![Optuna](https://img.shields.io/badge/Optuna-2B2D42?style=flat)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
