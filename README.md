@@ -60,6 +60,55 @@ SK AI Extracurricular Program · Capability-based New Business Diagnosis AI Proj
 
 ---
 
+## 🚀 Projects
+
+<code><b>Whisper Quantization & Accent Robustness Analysis</b></code>
+<br>
+WER gap between Korean and native accents, and mixed-precision protection
+
+<br>
+
+<code><b>Small-School Crisis Prediction</b></code> · <a href="https://github.com/yelran/small-school-crisis-simulation">Repository ↗</a>
+<br>
+Small-school crisis prediction model and simulation
+
+<br>
+
+<code><b>AI·V2I-based School Zone Safety System</b></code> · <a href="https://github.com/yelran/V2I-Blindspot-Detect">Repository ↗</a>
+<br>
+Pedestrian-approach model and V2I hazard detection
+
+<br>
+
+<code><b>JobAI</b></code> · <a href="https://github.com/yelran/jobai-ai">Repository ↗</a>
+<br>
+AI job recommendation based on résumé–posting matching
+
+<br>
+
+<code><b>LG Aimers Hackathon</b></code> · <a href="https://github.com/yelran/2026_LGaimers">Repository ↗</a>
+<br>
+EXAONE-4.0-1.2B model compression
+
+
+<br>
+
+<code><b>Admissions RAG Chatbot</b></code> · <a href="https://github.com/yelran/suryongbot">Repository ↗</a>
+<br>
+RAG chatbot on Sungshin Women's University admission guidelines
+
+<br>
+
+<code><b>New Business Diagnosis AI (SKT)</b></code> · <a href="https://github.com/yelran/SKsuniC-newbiz-ai">Repository ↗</a>
+<br>
+Capability-based new business diagnosis AI
+
+
+
+---
+
+
+
 ## 💻 Tech Stack
 
 **Languages**
