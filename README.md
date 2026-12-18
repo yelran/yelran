@@ -62,7 +62,7 @@ SK AI Extracurricular Program · Capability-based New Business Diagnosis AI Proj
 
 ## 🚀 Projects
 
-<code><b>Whisper Quantization & Accent Robustness Analysis</b></code>
+<code><b>Whisper Quantization &amp; Accent Robustness Analysis</b></code> · <a href="https://github.com/yelran/Whisper-Quantization-RAMP">Repository ↗</a>
 <br>
 WER gap between Korean and native accents, and mixed-precision protection
 
